@@ -1,7 +1,7 @@
-# Prompt to Prototype Vibe Coding Challenge
+# Prompt to Prototype Agentic Coding Challenge
 
-The SkillUp Artificial Intelligence (AI) **Prompt to Prototype** is a fast-paced AI-powered creation challenge.  
-In one hour, you'll take an idea from a concept to a working **prototype** using Microsoft Copilot and GitHub Copilot.
+The **Prompt to Prototype** is a fast-paced AI-powered creation challenge.  
+In one hour, you'll take an idea from a concept to a working **prototype** using Microsoft Copilot and GitHub Copilot with Spark.
 
 You'll go through **six key stages**:
 
@@ -11,12 +11,6 @@ You'll go through **six key stages**:
 4. Branding — give your product a look, feel, and personality
 5. Prototype — build your Minimum Viable Product (MVP)
 6. Submit — package your work for sharing
-
-Visit [https://aka.ms/skillupai/ptpchallenge](https://aka.ms/skillupai/ptpchallenge) to learn more about the Challenge and get started.
-
-## 🛤️ Choose Your Prototyping Path
-
-At Step 6 (Prototyping), you'll choose one of two paths. **Both work with GitHub Copilot Free tier** and are designed for accessibility.
 
 ### Option A: Code a Web Page
 
@@ -32,36 +26,9 @@ At Step 6 (Prototyping), you'll choose one of two paths. **Both work with GitHub
 
 **What you'll do:** Use the artifacts you created in earlier steps (PRD, branding) and integrate them into a working HTML page using GitHub Copilot's chat and inline edit features.
 
-### Option B: Create a Document
-
-**Best for:** Writing-focused creation with AI as co-author
-
-| Feature | Description |
-|---------|-------------|
-| Format | Markdown-first artifact |
-| Focus | Language, structure, clarity, accessibility |
-| Works with | GitHub Free, Copilot in VS Code |
-| Great for | Dyslexia, fatigue, cognitive overload, "I don't feel like coding today" |
-
-**What you'll do:** Use premade use cases to explore document-based prototyping with Copilot as your co-author, focusing on clear communication and structure.
-
-### ✅ Both Options
-
-- Feel like building something
-- Demonstrate AI-assisted creation
-- Work with GitHub Copilot Free tier
-- Do **not** require Enterprise-only Copilot agents
-
-## Copilot Compatibility
-
-This challenge is designed for **GitHub Copilot Free Tier** users. All core features work with:
-- **Copilot Chat** - Your AI pair programmer
-- **Inline Chat** - Quick edits with Ctrl+I / Cmd+I  
-- **Code Completions** - Auto-suggestions as you type
-
 ## Getting Started
 
-1. Visit the [Prompt to Prototype Challenge Guide](https://aka.ms/skillupai/ptpchallenge)
+1. Read the Prompt to Prototype Challenge
 2. Work through Steps 1-5 to develop your idea, research, PRD, and branding
 3. At Step 6, choose Option A or Option B based on your preferences
 4. Follow the instructions in your chosen path's repository
