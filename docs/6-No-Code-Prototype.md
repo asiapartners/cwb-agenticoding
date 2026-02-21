@@ -222,18 +222,12 @@ Make your prototype publicly accessible to share with others and include in your
 
 1. Click the Publish button (top right)
 2. Wait for the publishing process to complete
-3. Copy the generated link for sharing
-
-## 6.13 Submit Your Work
-
-Submit your prototype link when possible for completion of this step. Give your project a title and share the link to your prototype. 
-If you do not have a share link, put in the URL of the platform used.
-
-Provide:
-- Title
-- Prototype link
-
-## 6.14 Congratulations 🎉
+3. Open the Published Dropdown and set
+     - Visibility for All GitHub users 
+     - Data Access to Read-Only
+4. Copy the generated link for sharing
+ 
+## 6.13 Congratulations 🎉
 
 You've successfully transformed your idea into a working prototype using AI as your collaborative partner. From concept to functional application, you've experienced the power of AI-assisted development.
 
