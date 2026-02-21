@@ -195,5 +195,4 @@ Once Copilot generates your table:
 
 ## Navigation
 
-- Previous: [Introduction](../readme.md)
 - Next: [2.0 Research](2-research.md)
