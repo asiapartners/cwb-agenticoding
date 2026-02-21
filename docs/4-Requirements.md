@@ -141,5 +141,5 @@ If you generated a mockup or visual representation of your app:
 
 ## Navigation
 
-- Previous: [3.0 Branding](docs/3-Branding.md)
-- Next: [5.0 Prototype](docs/5-Prototype.md)
+- Previous: [3.0 Branding](3-Branding.md)
+- Next: [5.0 Prototype](5-Prototype.md)
