@@ -12,7 +12,7 @@ You'll go through **six key stages**:
 5. Prototype — build your Minimum Viable Product (MVP)
 6. Submit — package your work for sharing
 
-### Option A: Code a Web Page
+### Code a Web Page
 
 **Best for:** Building your own idea into a working prototype
 
@@ -30,8 +30,7 @@ You'll go through **six key stages**:
 
 1. Read the Prompt to Prototype Challenge
 2. Work through Steps 1-5 to develop your idea, research, PRD, and branding
-3. At Step 6, choose Option A or Option B based on your preferences
-4. Follow the instructions in your chosen path's repository
+3. Follow the instructions in your chosen path's repository
 
 ## Structure
 
