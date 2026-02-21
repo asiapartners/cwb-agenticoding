@@ -48,4 +48,4 @@ Submit the changes you have made to your submission.md file by creating a pull r
 ## Navigation
 
 - Previous: [6.0 Research](6-No-Code-Prototype.md)
-- Next: [8.0 Learnings and Resources](8-Learnings.md)
+- Next: [8.0 Learnings and Resources](8-Resources.md)
