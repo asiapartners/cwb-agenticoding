@@ -249,6 +249,6 @@ Ready to showcase your work? Let's move to the final step and create your projec
 
 ## Navigation
 
-- Previous: [5.0 Prototype](docs/5-Prototype.md)
-- Next: [7.0 Project Submission](docs/7-Submission.md)
+- Previous: [5.0 Prototype](5-Prototype.md)
+- Next: [7.0 Project Submission](7-Submission.md)
 
