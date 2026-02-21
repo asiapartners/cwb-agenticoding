@@ -2,7 +2,7 @@
 
 **Tagline:** A creative, compelling description of your project
 
-**Username:** Enter the Github username
+**Username:** Enter your Github username
 
 **Project Description:** Enter your project Description
 
