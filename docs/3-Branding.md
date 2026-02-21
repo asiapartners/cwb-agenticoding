@@ -84,5 +84,5 @@ Save your brand identity details so you can reference them when building your pr
 
 ## Navigation
 
-- Previous: [2.0 Research](docs/2-Research.md)
-- Next: [4.0 Product Requirements](docs/4-Requirements.md)
+- Previous: [2.0 Research](2-Research.md)
+- Next: [4.0 Product Requirements](4-Requirements.md)
