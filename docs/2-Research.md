@@ -138,5 +138,5 @@ Save your research output so you can reference it throughout the rest of the cha
 
 ## Navigation
 
-- Previous: [1.0 Idea Generation](docs/1-Ideation.md)
-- Next: [3.0 Branding](docs/3-Branding.md)
+- Previous: [1.0 Idea Generation](1-Ideation.md)
+- Next: [3.0 Branding](3-Branding.md)
