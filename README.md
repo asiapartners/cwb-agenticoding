@@ -34,7 +34,7 @@ By completing this exercise, you will strengthen your ability to:
 ### What You’ll Need
 Before you begin, make sure you have:
 
-- Copilot Chat in the browser at https://m365.cloud.microsoft/chat/
+- Copilot Chat in the browser at https://copilot.microsoft.com
 - Researcher Agent in M365 Copilot (optional for research stage)
 - AI Powered Prototyping tool or platform such as GitHub Spark or a GitHub Copilot in Visual Studio Code.
 - Screen Capture Software such as Snippet
@@ -64,13 +64,13 @@ This challenge will embrace AI assisted coding. For tools and platforms we recom
 This challenge focuses on developing an idea that doesn't require any sensitive data, information or a specific Microsoft related scenarios. The focus is to build understanding and development of skills in this space using a fabricated scenario.
 
 ### Let's Go!
-- Step 1 Idea Generation
-- Step 2 Research
-- Step 3 Branding
-- Step 4 Product Requirements
-- Step 5 Prototype
-- Step 6 No-Code Prototyping
-- Step 7 Project Submission
+- [Step 1 Idea Generation](docs/1-Ideation.md)
+- [Step 2 Research](docs/2-Research.md)
+- [Step 3 Branding](docs/3-Branding.md)
+- [Step 4 Product Requirements](docs/4-Product.md)
+- [Step 5 Prototype](docs/5-Prototype.md)
+- [Step 6 No-Code Prototyping](docs/6-No-Code-Prototyping.md)
+- [Step 7 Project Submission](docs/7-Submission.md)
 
 ## License
 
