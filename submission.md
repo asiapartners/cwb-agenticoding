@@ -1,0 +1,11 @@
+**Title:** Your project or application name
+
+**Tagline:** A creative, compelling description of your project
+
+**Username:** Enter the Github username
+
+**Project Description:** Enter your project Description
+
+**Prototype Share Link:** Enter the URL of your published protoype
+
+**Value Proposition:** Enter why this will be valuable to your target audience
