@@ -12,63 +12,65 @@ You'll go through **six key stages**:
 5. Prototype — build your Minimum Viable Product (MVP)
 6. Submit — package your work for sharing
 
-### Code a Web Page
+You’ll finish with a clear, scoped idea and a functional MVP you can continue refining after the session.
 
-**Best for:** Building your own idea into a working prototype
+Time Commitment: 60+ minutes.
 
-| Feature | Description |
-|---------|-------------|
-| Format | Single-file HTML/JS solution |
-| Build step | None required |
-| Terminal | Not required |
-| Works with | GitHub Free, Copilot in VS Code, screen readers & zoom |
-| Great for | Pairing, co-creation sessions |
+Skill Level: Open to all levels and roles.
 
-**What you'll do:** Use the artifacts you created in earlier steps (PRD, branding) and integrate them into a working HTML page using GitHub Copilot's chat and inline edit features.
+### Learning Objectives / Outcomes
+By completing this exercise, you will strengthen your ability to:
 
-## Getting Started
+- Generate and refine ideas using structured prompts and creative constraints
+- Conduct targeted research to explore a domain, validate an idea, and identify potential gaps
+- Perform a high-level market and competitive analysis using AI tools to synthesize insights quickly
+- Translate ideas into clear product requirements that guide a build
+- Develop a brand identity that communicates your product’s vibe and value
+- Use AI as a creative and technical collaborator — from research and ideation to code generation and design
+- Scope an MVP effectively so you can deliver something functional within a short timeframe
+- Prototype rapidly in either no-code tools or with GitHub Copilot-assisted development
+- Package and present your work in a way that’s compelling to share
 
-1. Read the Prompt to Prototype Challenge
-2. Work through Steps 1-5 to develop your idea, research, PRD, and branding
-3. Follow the instructions in your chosen path's repository
+### What You’ll Need
+Before you begin, make sure you have:
 
-## Structure
+- Copilot Chat in the browser at https://m365.cloud.microsoft/chat/
+- Researcher Agent in M365 Copilot (optional for research stage)
+- AI Powered Prototyping tool or platform such as GitHub Spark or a GitHub Copilot in Visual Studio Code.
+- Screen Capture Software such as Snippet
 
-```
-.
-├── docs/                           # Challenge documentation (GitHub Pages)
-│   ├── index.html                  # Introduction and path chooser
-│   ├── idea-generation.html        # Step 1
-│   ├── research.html               # Step 2
-│   ├── branding.html               # Step 3
-│   ├── product-requirements.html   # Step 4
-│   ├── prototype.html              # Step 5
-│   ├── code-prototyping.html       # Step 6 (path chooser)
-│   ├── learnings-resources.html    # Step 7
-│   └── vibe-coding-guide.html      # Comprehensive Vibe Coding Guide
-├── templates/
-│   ├── option-a/                   # Code a Web Page starter files
-│   │   ├── index.html              # Single-file HTML template
-│   │   └── README.md               # Getting started instructions
-│   └── option-b/                   # Create a Document templates
-│       ├── README.md               # Getting started instructions
-│       ├── product-pitch.md        # Product pitch template
-│       ├── user-guide.md           # User guide template
-│       ├── blog-post.md            # Blog post template
-│       ├── faq.md                  # FAQ template
-│       └── presentation.md         # Presentation outline template
-├── .github/
-│   └── copilot-instructions.md     # Workspace instructions for Copilot
-└── README.md
-```
+### Expectations & Output
+By the end of this session you should have:
 
-## Tips
+- A scoped, realistic MVP idea
+- Research summary (market insights, competitors, audience)
+- A basic PRD (must-have + nice-to-have features)
+- Brand identity (name, tagline, color palette, logo)
+- A working prototype (no-code app or coded MVP)
+- A submission package (title, tagline, description, project image)
 
-- **Use Copilot Chat** for generating content and asking questions
-- **Use Inline Chat (`Ctrl+I`)** for quick edits to selected code or text
-- **Let completions help** - just start typing and press `Tab` to accept suggestions
-- Keep it **lean** - aim for a single, clear outcome
-- Focus on demonstrating AI-assisted creation, not perfection
+### Tips for Success
+- Scope small first — the goal is to finish something within the workshop time
+- Use stretch goals as optional extras — don’t let them derail your MVP
+- Stay in the same Copilot chat for your project — this keeps all context in one place
+- Document as you go — each module’s output will help with your submission package
+
+### Tools, Platform and Security Guidance
+This challenge will embrace AI assisted coding. For tools and platforms we recommend:
+
+- GitHub Spark is recommended for a no-code platform(if available to you)
+- GitHub Copilot or other internal approved AI-assisted coding agents for an AI assisted coding agent
+- Other platforms and tools can be explored but it's essential you do so responsibly.
+This challenge focuses on developing an idea that doesn't require any sensitive data, information or a specific Microsoft related scenarios. The focus is to build understanding and development of skills in this space using a fabricated scenario.
+
+### Let's Go!
+- Step 1 Idea Generation
+- Step 2 Research
+- Step 3 Branding
+- Step 4 Product Requirements
+- Step 5 Prototype
+- Step 6 No-Code Prototyping
+- Step 7 Project Submission
 
 ## License
 
