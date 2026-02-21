@@ -40,5 +40,5 @@ In Step 6, build your own idea into a working prototype, using GitHub Copilot Fr
 
 ## Navigation
 
-- Previous: [4.0 Product Requirements](docs/4-Requirements.md)
-- Next: [6.0 Code Prototyping](docs/6-No-Code-Prototype.md)
+- Previous: [4.0 Product Requirements](4-Requirements.md)
+- Next: [6.0 Code Prototyping](6-No-Code-Prototype.md)
