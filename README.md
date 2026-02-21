@@ -67,9 +67,9 @@ This challenge focuses on developing an idea that doesn't require any sensitive 
 - [Step 1 Idea Generation](docs/1-Ideation.md)
 - [Step 2 Research](docs/2-Research.md)
 - [Step 3 Branding](docs/3-Branding.md)
-- [Step 4 Product Requirements](docs/4-Product.md)
+- [Step 4 Product Requirements](docs/4-Requirements.md)
 - [Step 5 Prototype](docs/5-Prototype.md)
-- [Step 6 No-Code Prototyping](docs/6-No-Code-Prototyping.md)
+- [Step 6 No-Code Prototyping](docs/6-No-Code-Prototype.md)
 - [Step 7 Project Submission](docs/7-Submission.md)
 
 ## License
