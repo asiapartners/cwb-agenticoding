@@ -34,16 +34,19 @@ Submit the changes you have made to your submission.md file by creating a pull r
 **Steps:**
 1. Go to your GitHub repository
 2. Select your branch from the branch dropdown
-3. Click Compare & pull request
-4. Verify the branch settings:
+3. Click Compare & Pull request
+   <img width="1355" height="203" alt="image" src="https://github.com/user-attachments/assets/5aa2692f-2058-4985-867b-2ba752148688" />
+
+5. Verify the branch settings:
    - Base branch: main
    - Compare branch: your feature branch
-5. Enter:
+6. Enter:
    - Title: Short, clear summary of the change
    - Description: What you changed and why
-6. Click Create pull request
+7. Click Create Pull Request
+   
 
-✅ Your PR is now ready for review. 
+✅ Your PR is now ready for review, do not merge your pull request.
 
 ## Navigation
 
