@@ -4,7 +4,7 @@
 
 **Username:** Enter your Github username
 
-**Project Description:** Enter your project Description
+**Project Description:** Enter your project description
 
 **Prototype Share Link:** Enter the URL of your published protoype
 
