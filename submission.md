@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** Skill Swap Tiles
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Unlock Tech Careers with Everyday Skills — Match, Learn, and Discover Your Potential!
 
-**Username:** Enter your Github username
+**Username:** snehuh
 
-**Project Description:** Enter your project Description
+**Project Description:** kill Swap Tiles is a friendly, card-based matching game designed for women returning to the workforce after caregiving. Players match everyday life skills—like organization, problem-solving, and support—to relatable tech job roles. Through an intuitive pastel interface and instant feedback, the game demystifies tech pathways and reveals how familiar talents translate into rewarding tech careers. 
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:**[ Enter the URL of your published protoype](https://skill-swap-tiles--snehuh.github.app)
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** Skill Swap Tiles empowers women to confidently explore tech roles by connecting their real-life experiences to industry opportunities. The game makes tech accessible and relatable, breaking down barriers, increasing self-belief, and offering practical insight in a safe and welcoming environment.
