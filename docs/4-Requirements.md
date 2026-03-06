@@ -74,7 +74,40 @@ Now that your PRD has been created, we'll try to generate Markdown text as most 
 #### Prompt
 
 ```text
-Generate the PRD markdown text
+# Product Requirements Document (PRD)
+
+## 1. Vision & Objectives
+Create a simple, single‑page interactive prototype that promotes inclusive practices in tech. The goal is to empower learners and leaders with quick, engaging tools that highlight equity and diversity.
+
+## 2. User Stories
+- As a **student**, I want to take a short quiz so that I can see how my strengths align with tech roles.  
+- As a **tech leader**, I want a checklist of inclusive practices so that I can track progress easily.  
+- As an **educator**, I want a drag‑drop activity so that I can teach allyship in a fun way.  
+- As a **community member**, I want to visualize representation gaps so that I can understand where change is needed.  
+
+## 3. Feature List
+**MVP (≤1 hour build):**
+- Single‑page quiz with 5–7 hardcoded questions  
+- Checklist with toggle buttons and localStorage persistence  
+- Simple bar chart visualization using hardcoded data  
+- Drag‑drop activity with 3–4 cards  
+
+**Stretch Goals:**
+- Progress tracker with streaks  
+- Export summary as PDF or image  
+- Unlockable bonus scenarios or badges  
+
+## 4. Success Metrics
+- Users complete at least one activity (quiz, checklist, or drag‑drop) in under 5 minutes  
+- Positive feedback on clarity and ease of use  
+- At least 3 distinct audiences (students, leaders, educators) find the prototype relevant  
+
+## 5. Constraints or Assumptions
+- Must remain single‑page, front‑end only (HTML/JS or minimal React)  
+- No authentication, routing, or external APIs  
+- All data hardcoded into arrays or objects  
+- State stored in memory or localStorage only  
+
 ```
 
 ### Try to Export as a Downloadable File
