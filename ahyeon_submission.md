@@ -4,10 +4,10 @@
 
 **Tagline:** Cook Smarter With What You Have
 
-**Username:** your-github-username
+**Username:** liayeoni
 
 **Project Description:**  
-FridgeChef is a web app that helps users turn the ingredients they already have at home into delicious recipes. Users can enter their available ingredients, and the app instantly suggests 3–5 recipe ideas from a curated, static recipe list. The interface is simple, clean, and playful, featuring clickable ingredient icons, a “Most Ingredients Used” badge, and a “Surprise Me!” button to inspire creativity. This MVP is designed to be beginner-friendly, front-end only, and fully functional in a single-page layout.
+FridgeChef is a web app that helps users turn the ingredients they already have at home into delicious recipes. Users can enter their available ingredients, and the app instantly suggests 3–5 recipe ideas from a curated, static recipe list. The interface is simple, clean, and playful, featuring clickable ingredient icons, a “Surprise Me!” button that randomly selects a recipe to add a fun, playful element, a “Most Ingredients Used” badge, and other interactive elements to inspire creativity. This MVP is designed to be beginner-friendly, front-end only, and fully functional in a single-page layout.
 
 **Prototype Share Link:**  
 https://fridgechef--liayeoni.github.app/
