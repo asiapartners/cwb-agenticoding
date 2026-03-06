@@ -1,11 +1,12 @@
-**Title:** Your project or application name
+**Title:** SeQurity Signal
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Supporting diversity in quantum cyber security through accessible information
 
-**Username:** Enter your Github username
+**Username:** teal925
 
-**Project Description:** Enter your project Description
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Project Description:** A sleak, easy-to-use dashboard of quantum security news and opportunities. The web app highlights relevant news for cyber security professionals with technical definitions explained, quick actionable guidance and easy to read summaries. To help support diversity in terms of gender diversity, early-career professionals and students, the opportunities tab shows localised opportunities and clear statement of support for these communities.
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Prototype Share Link:** https://sequrity-signal--teal925.github.app/
+
+**Value Proposition:** My project’s value comes from making quantum‑security knowledge clear, accessible, and usable for a broader range of cybersecurity professionals. It distills complex, fast‑moving developments into concise, plain‑language insights so users can understand what’s happening and why it matters in under a minute. By reducing jargon and offering an inclusive, beginner‑friendly interface, it helps diversify who can confidently participate in post‑quantum security work and strengthens readiness across teams. 
