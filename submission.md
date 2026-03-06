@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** Bias Breaker
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Spot bias. Spark change.
 
-**Username:** Enter your Github username
+**Username:** rmcky0
 
-**Project Description:** Enter your project Description
+**Project Description:** Bias Breaker is a cheerful, single‑page quiz app designed to help HR professionals and teams identify unconscious bias in hiring. Through short interactive scenarios, users gain awareness and practical insights in under 10 minutes.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://bias-breaker--rmcky0.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** Bias Breaker makes bias awareness training quick, engaging, and accessible. By combining playful UI with instant feedback, it helps HR teams and leaders reflect on blind spots, compare results, and encourage inclusive practices without heavy training overhead.
