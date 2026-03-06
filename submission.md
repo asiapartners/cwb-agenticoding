@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** Tech Rally Stories
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Find your rhythm in tech — a playful, story-driven experience that helps beginners discover which tech role fits their strengths using sports metaphors and K-drama tropes.
 
-**Username:** Enter your Github username
+**Username:** janicegh
 
-**Project Description:** Enter your project Description
+**Project Description:** Tech Rally Stories is a single-page interactive experience designed to make tech careers feel accessible and unintimidating. Users explore a short story with K-drama tropes, play a timing mini-game inspired by racket sports, and receive a personalized tech role recommendation. The experience is beginner-friendly, culturally engaging, and scoped for fast, low-pressure exploration.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://tech-rally-stories--janicegh.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** Tech Rally Stories helps underrepresented beginners explore tech roles in a fun, relatable way. By blending storytelling and sports metaphors, it lowers intimidation, boosts confidence, and supports talent discovery for career switchers, students, and analysts — all without requiring prior technical knowledge.
