@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** Encourage People with Disabilities in Tech Workforce
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Step Out of Homes and Into Workforce to Encourage Diversity in Tech
 
-**Username:** Enter your Github username
+**Username:** de-anne
 
-**Project Description:** Enter your project Description
+**Project Description:** To encourage diversity in tech workspace, focusing on people with disabilities, eg wheelchair bound
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://skill-sparks--de-anne.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** This is valuable as it will assist them to be included back into the society, to be able to know how to start finding tech jobs. This will make them feel part of the society and be more inclusive.
