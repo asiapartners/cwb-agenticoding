@@ -1,0 +1,10 @@
+TITLE= CODE BUDDY
+TAGLINE = WHERE BUG MEETS BREAKTHROUGHS
+USERNAME = Tanisha1410-bot
+PROJECT DESCRIPTION = CodeBuddy is a lightweight, beginner-friendly coding assistant designed to help new programmers understand and fix common coding errors. Built as a single-page web prototype, CodeBuddy provides simple debugging hints and explanations for common mistakes such as syntax errors, loops, variables, and functions.
+The interface features a terminal-inspired dark developer UI that feels familiar to programmers while remaining approachable for beginners. Users can type a coding question, instantly receive helpful guidance, and learn how to debug problems step by step.
+By removing complexity such as authentication, external APIs, or backend services, CodeBuddy keeps the experience fast, focused, and accessible for anyone learning to code.
+The goal is to reduce frustration, improve debugging confidence, and support self-taught developers and students who lack mentorship.
+CodeBuddy — Where bugs meet breakthroughs.
+PROTOTYPE= https://codebuddy--Tanisha1410-bot.github.app
+Value Proposition = CodeBuddy helps beginner programmers, coding students, and self-taught developers quickly understand and fix common coding errors. By providing simple explanations and mentor-style debugging hints in a clean terminal-inspired interface, CodeBuddy reduces frustration, builds confidence, and helps learners improve their debugging skills without needing external help or complex tools.
