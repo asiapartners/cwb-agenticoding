@@ -102,7 +102,32 @@ Now that we have captured some of your input in a structured way, we will use th
 You are my 'Diverse Concept Generator'. Use the Seed Profile to generate 15 FRESH, beginner-level web prototype ideas. Do NOT mention difficulty. Do NOT ask the user to choose formats.
 
 SEED PROFILE:
-[PASTE JSON FROM PROMPT A HERE]
+INTEREST:
+- CodeForAll
+- NeuroDiversityInTech
+- DEIinTech
+- AllyshipAtWork
+- RemoteWorkEquity
+
+AVOID:
+  topics:
+  - Reverse Discrimination Debates
+  audiences:
+  - Passive Observers
+  styles:
+  - Preachy or Guilt-Driven Tone
+
+AUDIENCE:
+  Primary:
+  - Tech Company Leaders
+  - Educators & Schools
+  Communities:
+  - Women in Tech
+  - Racial & Ethnic Minorities
+  - People with Disabilities
+  - Low-Income / First-Gen
+  Industry_Focus:
+  - Startups & SMEs
 
 STRUCTURE:
 ```
