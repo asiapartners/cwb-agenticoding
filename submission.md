@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+Title: My First Game
 
-**Tagline:** A creative, compelling description of your project
+Tagline: Create your first game with AI — cute, simple, and totally yours.
 
-**Username:** Enter your Github username
+Username: (your GitHub username here)
 
-**Project Description:** Enter your project Description
+Project Description: A single-page web app for Japanese teenage girls to create their own mini game using AI-inspired customization. Includes a 3-question interest quiz, character and color selection, and a simple game preview.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+Prototype Share Link: (paste your published prototype URL here)
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+Value Proposition: Helps girls feel confident exploring tech by making game creation fun, personal, and approachable — no coding required.
