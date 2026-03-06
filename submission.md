@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** TechSpark
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** TechSpark is a friendly, colourful web app that encourages young women (school leavers) to explore tech careers.
 
-**Username:** Enter your Github username
+**Username:** Angela11223344
 
-**Project Description:** Enter your project Description
+**Project Description:** 
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://techspark-caree-golf--Angela11223344.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** 
