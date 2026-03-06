@@ -69,7 +69,54 @@ Now you'll use **Copilot Chat** to research your project idea. The prompt below 
 
 ```text
 You are my Product Research assistant. I'm working on:
-[INSERT PROJECT JSON]
+Trends / Facts
+
+| Claim                                   | Why it matters                          | Source | Date |
+|-----------------------------------------|-----------------------------------------|--------|------|
+| Single-page prototypes lower barriers   | Easier entry for beginners               | Smashing Magazine | 01/2025 |
+| Quizzes drive engagement in learning    | Interactive formats boost retention      | EdTech Magazine | 11/2024 |
+| Dashboards popular for quick insights   | Visual summaries aid decision-making     | UX Collective | 09/2024 |
+| Drag-drop games improve usability       | Simple mechanics encourage exploration   | Nielsen Norman Group | 07/2024 |
+| LocalStorage supports lightweight state | Enables persistence without backend      | MDN Docs | 02/2025 |
+
+Competitors
+
+| Name/Link | What it is | Engagement hook | What they do well | Note for us (beginner-feasible twist) |
+|-----------|------------|-----------------|------------------|---------------------------------------|
+| Kahoot (kahoot.com) | Quiz platform | Live multiplayer quizzes | Fun, competitive learning | Build single-page static quiz |
+| Google Data Studio | Data visualization tool | Interactive charts | Clear visual dashboards | Emulate with hardcoded chart |
+| Trello | Task board app | Drag-drop cards | Simple, intuitive UI | Make mini drag-drop checklist |
+| Flippity | Classroom games | Templates for teachers | Easy setup, playful formats | Create single-page quiz/game |
+| Notion | Workspace tool | Modular blocks | Flexible layouts | Simplify to static dashboard view |
+
+Audience Insights
+
+| Need/Behavior | Why it happens | Implication for our Minimum Viable Product (MVP) |
+|---------------|----------------|--------------------------------------------------|
+| Quick feedback | Learners want instant results | Include immediate score or progress bar |
+| Visual clarity | Users prefer simple visuals | Use clean charts or grids |
+| Low friction | Beginners avoid complex setup | No login, single-page interaction |
+
+Differentiators
+
+| Differentiator | How it helps | 1-line build hint (front-end only) |
+|----------------|--------------|------------------------------------|
+| Drag-drop play | Boosts engagement | Use draggable divs with CSS |
+| Instant scoring | Keeps users motivated | Simple JS tally on submit |
+| Persistent checklist | Encourages habit | Save state in localStorage |
+| Color-coded visuals | Improves clarity | Apply CSS classes for categories |
+| Scenario cards | Adds context | Hardcode card array with flip effect |
+
+Alternative Vibe Words
+
+| Word      | Tone cue        | Quick UI cue (color/type/layout) |
+|-----------|-----------------|----------------------------------|
+| Sleek     | Professional    | Dark gray + sans-serif           |
+| Playful   | Fun, lighthearted| Bright pastel + rounded buttons  |
+| Minimal   | Focused, clean  | White space + thin lines         |
+| Vibrant   | Energetic       | Bold colors + large headings     |
+| Retro     | Nostalgic       | Pixel font + blocky layout       |
+
 
 SCOPE RULES (BEGINNER, LOW-COMPLEXITY):
 - Keep ideas buildable as a single-page front-end (no auth, no external APIs, minimal state).
