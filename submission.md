@@ -1,11 +1,13 @@
-**Title:** Your project or application name
+Title: Pathway Mentor
 
-**Tagline:** A creative, compelling description of your project
+Tagline: Inclusive pathways, empowered futures.
 
-**Username:** Enter your Github username
+Username: glitchonmylace
 
-**Project Description:** Enter your project Description
+Project Description:  
+Pathway Mentor is a simple, single‑page web application that helps people with disabilities explore accessible career paths in technology. Users can select their accessibility needs and tech interests, then receive role suggestions and curated learning resources in a supportive, modern interface.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+Prototype Share Link: https://pathway-mentor--glitchonmylace.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+Value Proposition:  
+Pathway Mentor provides disabled job seekers with clarity, encouragement, and tailored entry points into the tech industry. By combining accessibility filters, role suggestions, and learning resources in one lightweight tool, it reduces barriers and empowers users to take their first confident steps toward a career in technology.
