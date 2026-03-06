@@ -1,10 +1,10 @@
-**Title:** LogicLevel
+**Title:** EquityLens 
 
 **Tagline:** Decoupling identity from ability: where logic is the only source of truth
 
 **Username:** noviceqatheabhm
 
-**Project Description:** LogicLevel is a "skills-first" recruitment dashboard designed to eliminate unconscious bias in the cybersecurity hiring pipeline. By utilizing a "Blind Audition" mechanic, the platform hides candidate names, photos, and educational backgrounds, replacing them with anonymized Technical Logic Snippets (KQL/Python) and Skill Radar Charts. This ensures that the first point of contact between a recruiter and a candidate is based purely on technical merit and problem-solving capability.
+**Project Description:** EquityLens is a "skills-first" recruitment dashboard designed to eliminate unconscious bias in the cybersecurity hiring pipeline. By utilizing a "Blind Audition" mechanic, the platform hides candidate names, photos, and educational backgrounds, replacing them with anonymized Technical Logic Snippets (KQL/Python) and Skill Radar Charts. This ensures that the first point of contact between a recruiter and a candidate is based purely on technical merit and problem-solving capability.
 
 **Prototype Share Link:** https://equitylens--noviceqatheabhm.github.app
 
