@@ -1,0 +1,7 @@
+- [x] Project scaffolded with Vite React template.
+- [ ] Customize UI to minimalist black-and-white vector style.
+- [ ] Implement Pomodoro timer.
+- [ ] Add 'Join a Table' section.
+- [ ] Add 'Cafe Floor' grid with 3 mock users.
+- [ ] Ensure full responsiveness and lightweight design.
+- [ ] Update README.md with project details.
