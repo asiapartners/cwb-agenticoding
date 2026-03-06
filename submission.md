@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** AccessPath
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Skills Beyond Barriers — An inclusive platform to showcase abilities and connect with fair employers.
 
-**Username:** Enter your Github username
+**Username:** hulyarein
 
-**Project Description:** Enter your project Description
+**Project Description:** AccessPath is a lightweight, accessible web app that empowers Persons with Disabilities (PWDs) to build portfolios, helps recruiters evaluate anonymized skill cards, and provides resources for inclusive hiring. Designed as a single-page, no-backend prototype for rapid iteration.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://accesspath--hulyarein.github.app/
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** AccessPath reduces bias in hiring by anonymizing candidate skills, offering recruiters an accessibility checklist, and giving PWDs a simple way to present their work. This creates fairer opportunities, builds confidence, and helps organizations meet inclusivity goals.
