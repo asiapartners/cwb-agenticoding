@@ -1,11 +1,11 @@
-**Title:** Your project or application name
+**Title:** LogicLevel
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** Decoupling identity from ability: where logic is the only source of truth
 
-**Username:** Enter your Github username
+**Username:** noviceqatheabhm
 
-**Project Description:** Enter your project Description
+**Project Description:** LogicLevel is a "skills-first" recruitment dashboard designed to eliminate unconscious bias in the cybersecurity hiring pipeline. By utilizing a "Blind Audition" mechanic, the platform hides candidate names, photos, and educational backgrounds, replacing them with anonymized Technical Logic Snippets (KQL/Python) and Skill Radar Charts. This ensures that the first point of contact between a recruiter and a candidate is based purely on technical merit and problem-solving capability.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://equitylens--noviceqatheabhm.github.app
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** In the New Zealand tech sector, underrepresented groups—including Māori, Pasifika, and neurodivergent talent—often face "pedigree bias" during the initial 6-second resume scan. LogicLevel levels the playing field by forcing a merit-based evaluation. By requiring a "Shortlist" action before an identity is revealed, the platform transforms the hiring process from a search for "culture fit" into a search for "culture add," directly increasing diversity in high-demand fields like Cybersecurity and Threat Hunting.
