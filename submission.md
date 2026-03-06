@@ -1,11 +1,15 @@
-**Title:** Your project or application name
+**Title:** SmartCart AI
 
-**Tagline:** A creative, compelling description of your project
+**Tagline:** AI-powered dashboard to understand customer purchasing behavior.
 
-**Username:** Enter your Github username
+**Username:** Sargam-Ghagre
 
-**Project Description:** Enter your project Description
+**Project Description:** SmartCart AI is a simple data analytics dashboard that analyzes retail customer data
+to understand purchasing patterns, identify top customers, and visualize buying trends.
+The project helps small retailers make data-driven decisions using simple AI insights.
 
-**Prototype Share Link:** Enter the URL of your published protoype
+**Prototype Share Link:** https://github.com/Sargam-Ghagre/SmartCart-Customer-Data-Analysis
 
-**Value Proposition:** Enter why this will be valuable to your target audience
+**Value Proposition:** Small businesses often have customer data but lack tools to analyze it.
+SmartCart AI converts raw retail data into simple visual insights,
+helping store owners understand customer behavior and improve sales decisions.
